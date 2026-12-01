@@ -1,7 +1,8 @@
 Posts on Qiita
 
-created 2026-11-14
+created 2026-12-01
 
+- [サイコロで6が出るまでの平均回数は？ ただし奇数は一度も出ていない — マルコフ連鎖アプリで解く](https://qiita.com/SaitoTsutomu/items/d8e79e68079f06f5b04e)
 - [CP-SAT（Google OR-Tools）入門](https://qiita.com/SaitoTsutomu/items/20f3c52337d773382381)
 - [Polars 200で追加されたMap型](https://qiita.com/SaitoTsutomu/items/f86c8f4eb613f3e016d8)
 - [PolarsのMap型で一次式を計算する](https://qiita.com/SaitoTsutomu/items/6a0780155ea1134c1824)
